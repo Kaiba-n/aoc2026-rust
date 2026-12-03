@@ -19,3 +19,4 @@ Puzzle inputs aren't included in this repo, per Advent of Code's request.
 | Day | Part 1 | Part 2 |
 |-----|--------|--------|
 | 01  | ⭐     | ⭐     |
+| 02 | ⭐ | ⭐ |
